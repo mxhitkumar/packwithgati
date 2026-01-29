@@ -194,10 +194,10 @@
                         <a href="/">
                             <img class="logo-default"
                                 srcset="/static/images/logo-dark.png, /static/images/logo-dark%402x.png 2x"
-                                src="/static/images/logo%402x.png" alt="Gati Express Packers and Movers">
+                                src="/static/images/logo%402x.png" alt="Gati Express">
                             <img class="logo-dark"
                                 srcset="/static/images/logo-dark.png, /static/images/logo-dark%402x.png%202x"
-                                src="/static/images/logo-dark%402x.png" alt="Gati Express Packers and Movers">
+                                src="/static/images/logo-dark%402x.png" alt="Gati Express">
                         </a>
                     </div><!-- #logo end -->
 
@@ -206,15 +206,22 @@
                             <i class="i-plain bi-telephone m-0"></i>
                             <div class="he-text fw-normal text-white-50">
                                 Call Us:
-                                <span><a href="tel:+111-22-33-44" class="text-white fw-medium">+918199073923</a></span>
+                                <span><a href="tel:918199073923" class="text-white fw-medium">+918199073923</a></span>
                             </div>
                         </li>
                         <li>
                             <i class="i-plain bi-envelope m-0"></i>
                             <div class="he-text fw-normal text-white-50">
                                 Email Us:
-                                <span><a href="mailto:info@expertgatipackers.com" target="_top"
-                                        class="text-white fw-medium">info@expertgatipackers.com</a></span>
+                                <span><a href="mailto:packwithgatipackersandmovers001@gmail.com" target="_top"
+                                        class="text-white fw-medium">packwithgatipackersandmovers001@gmail.com</a></span>
+                            </div>
+                        </li>
+                        <li>
+                            <!-- <i class="i-plain bi-envelope m-0"></i> -->
+                            <div class="he-text fw-normal text-white-50">
+                                GST NO:
+                                <span><a target="_top" class="text-white fw-medium">27BSJPG0203P2ZP</a></span>
                             </div>
                         </li>
                     </ul>
@@ -316,12 +323,9 @@
                                 <p class="mb-4">Shift to your new Home, So we're here. Please send us your Deatils &amp;
                                     our team will contact your email asap.</p>
                                 <div class="form-widget">
+                                    <form class="row home-moving-form position-relative mb-0" id="movingForm"
+                                        method="post" novalidate>
 
-
-                                    <form class="row home-moving-form position-relative mb-0" action="" method="post"
-                                        enctype="multipart/form-data" novalidate>
-                                        <input type="hidden" name="csrfmiddlewaretoken"
-                                            value="xGVC8LawHZtPScY82OC96Oc9EazdbfdaQ2RHPkQ9zYf7z4Xto8irjcTCEmQ7x6oO">
                                         <div class="form-process" style="display:none;">
                                             <div class="css3-spinner">
                                                 <div class="css3-spinner-scaler"></div>
@@ -333,10 +337,8 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-truck"></i></span>
                                                 <input type="text" name="location_from" placeholder="Location From"
-                                                    maxlength="255" class="form-control required" required
-                                                    id="id_location_from">
+                                                    maxlength="255" class="form-control required" required>
                                             </div>
-
                                         </div>
 
                                         <div class="col-sm-6 form-group">
@@ -344,10 +346,8 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-map"></i></span>
                                                 <input type="text" name="location_to" placeholder="Location To"
-                                                    maxlength="255" class="form-control required" required
-                                                    id="id_location_to">
+                                                    maxlength="255" class="form-control required" required>
                                             </div>
-
                                         </div>
 
                                         <div class="col-sm-6 form-group">
@@ -355,9 +355,8 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-person"></i></span>
                                                 <input type="text" name="name" placeholder="Your Full Name"
-                                                    maxlength="200" class="form-control required" required id="id_name">
+                                                    maxlength="200" class="form-control required" required>
                                             </div>
-
                                         </div>
 
                                         <div class="col-sm-6 form-group">
@@ -365,10 +364,8 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-envelope"></i></span>
                                                 <input type="email" name="email" placeholder="Your Email"
-                                                    maxlength="254" class="form-control required" required
-                                                    id="id_email">
+                                                    maxlength="254" class="form-control required" required>
                                             </div>
-
                                         </div>
 
                                         <div class="col-sm-6 form-group">
@@ -376,9 +373,8 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-telephone-outbound"></i></span>
                                                 <input type="number" name="phone" placeholder="Your Phone Number"
-                                                    maxlength="50" class="form-control required" required id="id_phone">
+                                                    maxlength="50" class="form-control required" required>
                                             </div>
-
                                         </div>
 
                                         <div class="col-sm-6 form-group">
@@ -386,20 +382,21 @@
                                                 <span class="input-group-text bg-transparent"><i
                                                         class="bi-calendar-week"></i></span>
                                                 <input type="text" name="date" placeholder="Your Date"
-                                                    class="home-date form-control required" id="id_date">
+                                                    class="home-date form-control required">
                                             </div>
-
                                         </div>
 
-                                        <!-- Honeypot: hidden -->
-                                        <input type="hidden" name="botcheck" id="id_botcheck">
+                                        <!-- Honeypot -->
+                                        <input type="hidden" name="botcheck">
 
                                         <div class="col-12">
                                             <button type="submit"
-                                                class="btn bg-color text-white fw-medium w-100 py-2 mt-2">Contact
-                                                Us</button>
+                                                class="btn bg-color text-white fw-medium w-100 py-2 mt-2">
+                                                Contact Us
+                                            </button>
                                         </div>
                                     </form>
+
                                 </div>
                             </div>
                         </div>
@@ -904,7 +901,7 @@
                                         Room No. 301, Tanmay Villa, Sector 9,<br>
                                         Airoli, Navi Mumbai<br>
                                     </address>
-                                    <h3 class="mb-3"><a href="tel:+111-22-33-44"><i class="fa-solid fa-phone me-1"
+                                    <h3 class="mb-3"><a href="tel:918199073923"><i class="fa-solid fa-phone me-1"
                                                 style="font-size: 22px;"></i> +918199073923</a></h3>
                                     <div class="d-flex justify-content-md-end">
                                         <!-- <a href="/#" class="social-icon si-small text-white bg-facebook"
@@ -963,17 +960,105 @@
 
 
 
+    <!-- ================= SCRIPTS ================= -->
+
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            if (window.flatpickr) {
-                flatpickr('.home-date', { dateFormat: 'Y-m-d' });
+        /* ---------- Validation ---------- */
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+
+        function isValidPhone(phone) {
+            return /^[6-9][0-9]{9}$/.test(phone);
+        }
+
+        /* ---------- WhatsApp Alert ---------- */
+        /* ----------function sendWhatsAppAlert(data) {
+            const message =
+                `🚚 New Moving Lead\n\n` +
+                `From: ${data.location_from}\n` +
+                `To: ${data.location_to}\n` +
+                `Name: ${data.name}\n` +
+                `Email: ${data.email}\n` +
+                `Phone: ${data.phone}\n` +
+                `Date: ${data.date}`;
+
+            const url =
+                `https://wa.me/918199073923?text=${encodeURIComponent(message)}`;
+
+            window.open(url, "_blank");
+        } Alert ---------- */
+
+        /* ---------- Form Submit ---------- */
+        document.getElementById("movingForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const form = e.target;
+
+            // Simple honeypot bot check
+            if (form.botcheck.value !== "") return;
+
+            const email = form.email.value.trim();
+            const phone = form.phone.value.trim();
+
+            if (!isValidEmail(email)) {
+                alert("Invalid email address");
+                return;
             }
+
+            if (!isValidPhone(phone)) {
+                alert("Invalid phone number");
+                return;
+            }
+
+            document.querySelector(".form-process").style.display = "block";
+
+            const googleFormURL =
+                "https://docs.google.com/forms/d/1yXUfsXzJNEVylCqPXNMaKEzomSIMyCASyWPRtv73prk/formResponse";
+
+            let year = "", month = "", day = "";
+            if (form.date.value.includes("-")) {
+                [year, month, day] = form.date.value.split("-");
+            }
+
+            const data = new FormData();
+            data.append("entry.412959369", form.location_from.value);
+            data.append("entry.908649083", form.location_to.value);
+            data.append("entry.340834121", form.name.value);
+            data.append("entry.1058251324", email);
+            data.append("entry.2135405290", phone);
+            data.append("entry.728161333_year", year);
+            data.append("entry.728161333_month", month);
+            data.append("entry.728161333_day", day);
+
+            fetch(googleFormURL, {
+                method: "POST",
+                mode: "no-cors",
+                body: data
+            }).then(() => {
+                document.querySelector(".form-process").style.display = "none";
+
+                /* ---------- sendWhatsAppAlert({
+                    location_from: form.location_from.value,
+                    location_to: form.location_to.value,
+                    name: form.name.value,
+                    email: email,
+                    phone: phone,
+                    date: form.date.value
+                }); Alert ---------- */
+
+                alert("Thank you! We will contact you soon.");
+                form.reset();
+            });
         });
     </script>
 
-    <script src="/static/js/plugins.min.js"></script>
-    <script src="/static/js/functions.bundle.js"></script>
-    <script src="/static/js/components/datepicker.js"></script>
+
+    <!-- Deferred JS -->
+    <script src="/static/js/plugins.min.js" defer></script>
+    <script src="/static/js/functions.bundle.js" defer></script>
+    <script src="/static/js/components/datepicker.js" defer></script>
+
     <script>
         jQuery('.home-date').datepicker({
             autoclose: true,
