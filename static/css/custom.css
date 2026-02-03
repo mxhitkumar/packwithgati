@@ -5,3 +5,210 @@
 	Overwriting Default Theme Styles for Better Handling Updates
 -----------------------------------------------------------------*/
 
+/* Logo Text Styling */
+#logo .logo-text {
+	font-size: 24px;
+	font-weight: 700;
+	color: #fff;
+	text-decoration: none;
+	display: inline-block;
+	letter-spacing: 0.5px;
+	transition: all 0.3s ease;
+	padding: 8px 15px;
+	border-radius: 4px;
+}
+
+#logo .logo-text:hover {
+	color: #fff;
+	background: rgba(255, 255, 255, 0.1);
+	text-decoration: none;
+}
+
+#logo .logo-text strong {
+	font-weight: 700;
+	background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+/* Mobile View Logo */
+@media (max-width: 991px) {
+	#logo .logo-text {
+		font-size: 20px;
+		padding: 6px 12px;
+	}
+}
+
+@media (max-width: 768px) {
+	#logo .logo-text {
+		font-size: 18px;
+		padding: 5px 10px;
+	}
+
+	#logo .logo-text strong {
+		font-size: 16px;
+	}
+}
+
+/* Hamburger Menu - Mobile Visibility Fix */
+.primary-menu-trigger {
+	display: none;
+	z-index: 9999;
+	cursor: pointer;
+}
+
+.cnvs-hamburger {
+	background: none;
+	border: none;
+	padding: 10px;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 50px;
+	height: 50px;
+	position: relative;
+}
+
+.cnvs-hamburger-box {
+	display: inline-block;
+	position: relative;
+	width: 30px;
+	height: 20px;
+}
+
+.cnvs-hamburger-inner {
+	display: block;
+	position: absolute;
+	width: 100%;
+	height: 2px;
+	background: #fff;
+	top: 9px;
+	transition: all 0.3s ease;
+	left: 0;
+}
+
+.cnvs-hamburger-inner::before {
+	content: '';
+	display: block;
+	position: absolute;
+	width: 100%;
+	height: 2px;
+	background: #fff;
+	top: -8px;
+	transition: all 0.3s ease;
+	left: 0;
+}
+
+.cnvs-hamburger-inner::after {
+	content: '';
+	display: block;
+	position: absolute;
+	width: 100%;
+	height: 2px;
+	background: #fff;
+	top: 8px;
+	transition: all 0.3s ease;
+	left: 0;
+}
+
+/* Mobile Menu Toggle */
+@media (max-width: 991px) {
+	.primary-menu-trigger {
+		display: flex;
+	}
+
+	.cnvs-hamburger:hover .cnvs-hamburger-inner,
+	.cnvs-hamburger:hover .cnvs-hamburger-inner::before,
+	.cnvs-hamburger:hover .cnvs-hamburger-inner::after {
+		background: #1a73e8;
+	}
+}
+
+/* Active Hamburger State */
+.cnvs-hamburger.active .cnvs-hamburger-inner {
+	background: transparent;
+}
+
+.cnvs-hamburger.active .cnvs-hamburger-inner::before {
+	top: 0;
+	transform: rotate(45deg);
+	background: #1a73e8;
+}
+
+.cnvs-hamburger.active .cnvs-hamburger-inner::after {
+	top: 0;
+	transform: rotate(-45deg);
+	background: #1a73e8;
+}
+
+/* Primary Menu Mobile Responsive */
+.primary-menu {
+	transition: all 0.3s ease;
+}
+
+@media (max-width: 991px) {
+	.primary-menu {
+		position: fixed;
+		left: -100%;
+		top: 70px;
+		flex-direction: column;
+		background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+		width: 100%;
+		text-align: left;
+		transition: left 0.3s;
+		z-index: 9998;
+		padding: 20px 0;
+		box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+	}
+
+	.primary-menu.active {
+		left: 0;
+	}
+
+	.primary-menu .menu-container {
+		flex-direction: column;
+	}
+
+	.primary-menu .menu-item {
+		width: 100%;
+		padding: 0;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+	}
+
+	.primary-menu .menu-link {
+		padding: 15px 20px;
+		display: block;
+		color: #fff;
+		transition: all 0.3s ease;
+	}
+
+	.primary-menu .menu-link:hover {
+		background: rgba(255, 255, 255, 0.1);
+		padding-left: 25px;
+	}
+}
+
+/* Header Mobile Fix */
+@media (max-width: 768px) {
+	#header {
+		padding: 15px 0;
+	}
+
+	.header-row {
+		min-height: auto;
+	}
+}
+
+/* Logo Transition */
+#logo {
+	transition: all 0.3s ease;
+}
+
+#logo .logo-text {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

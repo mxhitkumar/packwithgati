@@ -137,6 +137,15 @@
 
     <!-- Extra header scripts -->
 
+    <!-- Google Analytics (Add your GA ID here) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX'); // Replace with your Google Analytics ID
+    </script>
+
 
     <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta http-equiv="x-ua-compatible" content="IE=edge">
@@ -1055,9 +1064,9 @@
 
 
     <!-- Deferred JS -->
-    <script src="/static/js/plugins.min.js" defer></script>
-    <script src="/static/js/functions.bundle.js" defer></script>
-    <script src="/static/js/components/datepicker.js" defer></script>
+    <script src="static/js/plugins.min.js" defer></script>
+    <script src="static/js/functions.bundle.js" defer></script>
+    <script src="static/js/components/datepicker.js" defer></script>
 
     <script>
         jQuery('.home-date').datepicker({
