@@ -1,214 +1,166 @@
 /* ----------------------------------------------------------------
-	Custom CSS
-
-	Add all your Custom Styled CSS here for New Styles or
-	Overwriting Default Theme Styles for Better Handling Updates
+   Custom CSS
 -----------------------------------------------------------------*/
 
-/* Logo Text Styling */
+:root {
+	--gati-brand: #1a73e8;
+	--gati-brand-dark: #1557b0;
+}
+
 #logo .logo-text {
-	font-size: 24px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.25rem;
 	font-weight: 700;
+	letter-spacing: 0.4px;
 	color: #fff;
 	text-decoration: none;
-	display: inline-block;
-	letter-spacing: 0.5px;
-	transition: all 0.3s ease;
-	padding: 8px 15px;
-	border-radius: 4px;
+	padding: 0.4rem 0.8rem;
+	border-radius: 0.35rem;
+	transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-#logo .logo-text:hover {
+#logo .logo-text:hover,
+#logo .logo-text:focus-visible {
 	color: #fff;
-	background: rgba(255, 255, 255, 0.1);
+	background-color: rgba(255, 255, 255, 0.12);
 	text-decoration: none;
 }
 
-#logo .logo-text strong {
-	font-weight: 700;
-	background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
-	-webkit-background-clip: text;
-	-webkit-text-fill-color: transparent;
-	background-clip: text;
+#logo .logo-text:focus-visible {
+	outline: 2px solid rgba(255, 255, 255, 0.45);
+	outline-offset: 2px;
 }
 
-/* Mobile View Logo */
-@media (max-width: 991px) {
-	#logo .logo-text {
-		font-size: 20px;
-		padding: 6px 12px;
-	}
-}
-
-@media (max-width: 768px) {
-	#logo .logo-text {
-		font-size: 18px;
-		padding: 5px 10px;
-	}
-
-	#logo .logo-text strong {
-		font-size: 16px;
-	}
-}
-
-/* Hamburger Menu - Mobile Visibility Fix */
 .primary-menu-trigger {
 	display: none;
-	z-index: 9999;
-	cursor: pointer;
 }
 
 .cnvs-hamburger {
-	background: none;
-	border: none;
-	padding: 10px;
-	cursor: pointer;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	width: 50px;
-	height: 50px;
-	position: relative;
+	border: 0;
+	background: transparent;
+	padding: 0.5rem;
 }
 
 .cnvs-hamburger-box {
 	display: inline-block;
-	position: relative;
-	width: 30px;
+	width: 28px;
 	height: 20px;
+	position: relative;
+}
+
+.cnvs-hamburger-inner,
+.cnvs-hamburger-inner::before,
+.cnvs-hamburger-inner::after {
+	display: block;
+	position: absolute;
+	left: 0;
+	width: 100%;
+	height: 2px;
+	background: #fff;
+	transition: transform 0.2s ease, opacity 0.2s ease, top 0.2s ease;
 }
 
 .cnvs-hamburger-inner {
-	display: block;
-	position: absolute;
-	width: 100%;
-	height: 2px;
-	background: #fff;
 	top: 9px;
-	transition: all 0.3s ease;
-	left: 0;
+}
+
+.cnvs-hamburger-inner::before,
+.cnvs-hamburger-inner::after {
+	content: "";
 }
 
 .cnvs-hamburger-inner::before {
-	content: '';
-	display: block;
-	position: absolute;
-	width: 100%;
-	height: 2px;
-	background: #fff;
-	top: -8px;
-	transition: all 0.3s ease;
-	left: 0;
+	top: -7px;
 }
 
 .cnvs-hamburger-inner::after {
-	content: '';
-	display: block;
-	position: absolute;
-	width: 100%;
-	height: 2px;
-	background: #fff;
-	top: 8px;
-	transition: all 0.3s ease;
-	left: 0;
+	top: 7px;
 }
 
-/* Mobile Menu Toggle */
-@media (max-width: 991px) {
-	.primary-menu-trigger {
-		display: flex;
-	}
-
-	.cnvs-hamburger:hover .cnvs-hamburger-inner,
-	.cnvs-hamburger:hover .cnvs-hamburger-inner::before,
-	.cnvs-hamburger:hover .cnvs-hamburger-inner::after {
-		background: #1a73e8;
-	}
-}
-
-/* Active Hamburger State */
-.cnvs-hamburger.active .cnvs-hamburger-inner {
+#header .primary-menu-trigger.primary-menu-trigger-active .cnvs-hamburger-inner {
 	background: transparent;
 }
 
-.cnvs-hamburger.active .cnvs-hamburger-inner::before {
+#header .primary-menu-trigger.primary-menu-trigger-active .cnvs-hamburger-inner::before {
 	top: 0;
 	transform: rotate(45deg);
-	background: #1a73e8;
 }
 
-.cnvs-hamburger.active .cnvs-hamburger-inner::after {
+#header .primary-menu-trigger.primary-menu-trigger-active .cnvs-hamburger-inner::after {
 	top: 0;
 	transform: rotate(-45deg);
-	background: #1a73e8;
 }
 
-/* Primary Menu Mobile Responsive */
-.primary-menu {
-	transition: all 0.3s ease;
-}
-
-@media (max-width: 991px) {
-	.primary-menu {
-		position: fixed;
-		left: -100%;
-		top: 70px;
-		flex-direction: column;
-		background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
-		width: 100%;
-		text-align: left;
-		transition: left 0.3s;
-		z-index: 9998;
-		padding: 20px 0;
-		box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+@media (max-width: 991.98px) {
+	#header-wrap {
+		position: relative;
 	}
 
-	.primary-menu.active {
+	.primary-menu-trigger {
+		display: flex;
+		align-items: center;
+	}
+
+	.primary-menu {
+		position: absolute;
+		top: calc(100% + 8px);
 		left: 0;
+		right: 0;
+		background: linear-gradient(135deg, var(--gati-brand), var(--gati-brand-dark));
+		border-radius: 0.6rem;
+		box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+		opacity: 0;
+		transform: translateY(-12px);
+		pointer-events: none;
+		transition: opacity 0.2s ease, transform 0.2s ease;
+		z-index: 20;
+	}
+
+	.primary-menu.primary-menu-active {
+		opacity: 1;
+		transform: translateY(0);
+		pointer-events: auto;
 	}
 
 	.primary-menu .menu-container {
+		display: flex;
 		flex-direction: column;
-	}
-
-	.primary-menu .menu-item {
-		width: 100%;
-		padding: 0;
-		border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+		padding: 0.35rem 0;
 	}
 
 	.primary-menu .menu-link {
-		padding: 15px 20px;
-		display: block;
 		color: #fff;
-		transition: all 0.3s ease;
+		padding: 0.75rem 1rem;
 	}
 
-	.primary-menu .menu-link:hover {
-		background: rgba(255, 255, 255, 0.1);
-		padding-left: 25px;
-	}
-}
-
-/* Header Mobile Fix */
-@media (max-width: 768px) {
-	#header {
-		padding: 15px 0;
+	.primary-menu .menu-link:hover,
+	.primary-menu .menu-link:focus-visible {
+		background: rgba(255, 255, 255, 0.12);
 	}
 
-	.header-row {
-		min-height: auto;
+	.header-buttons {
+		display: none !important;
 	}
 }
 
-/* Logo Transition */
-#logo {
-	transition: all 0.3s ease;
-}
+@media (max-width: 767.98px) {
+	#logo .logo-text {
+		font-size: 1.1rem;
+		padding: 0.25rem 0.5rem;
+	}
 
-#logo .logo-text {
-	display: flex;
-	align-items: center;
-	justify-content: center;
+	#header .header-extras {
+		display: none !important;
+	}
+
+	.heading-block h2[style*="font-size: 44px"] {
+		font-size: 1.7rem !important;
+		line-height: 1.35 !important;
+	}
+
+	.button {
+		margin-bottom: 0.6rem;
+	}
 }
