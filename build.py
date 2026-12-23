@@ -749,7 +749,11 @@ def page(slug, title, desc, h1, lead, body, crumbs=(), schema=(), faqs=(), form=
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{SITE}/static/images/favicon.png">
+<meta property="og:image" content="{SITE}{asset("images/og.png")}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{NAME}: packing and moving in Pune, Mumbai and Navi Mumbai">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F8D961">
 <link rel="icon" type="image/png" href="/static/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
